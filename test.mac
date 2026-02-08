@@ -1,0 +1,39 @@
+#Initialise the run
+/run/initialize
+
+#Set verbosity
+/process/em/verbose 0
+/control/verbose 0
+/tracking/verbose 0
+/run/verbose 1
+
+########################################
+# 打开可视化界面
+/vis/open OGL 600x600-0+0
+# 关闭自动更新
+/vis/viewer/set/autoRefresh false
+# 输出类型
+/vis/verbose errors
+# 画出世界
+/vis/drawVolume worlds
+# 观看视角
+/vis/viewer/set/viewpointThetaPhi 105 165 deg
+# 轨迹
+/vis/scene/add/trajectories smooth
+/vis/modeling/trajectories/create/drawByCharge
+/vis/modeling/trajectories/drawByCharge-0/default/setDrawStepPts true
+/vis/modeling/trajectories/drawByCharge-0/default/setStepPtsSize 2
+# 展示事件
+/vis/scene/endOfEventAction accumulate
+# 更新
+/vis/viewer/set/autoRefresh true
+########################################
+
+#20 keV monoenergetic electrons
+/gps/particle e-
+/gps/pos/type Point
+/gps/pos/centre 0. 0. 0. cm
+/gps/ang/type iso
+/gps/energy 20 keV
+
+/run/beamOn 1

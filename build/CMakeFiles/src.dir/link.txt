@@ -1,0 +1,2 @@
+/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/ar qc libsrc.a  CMakeFiles/src.dir/src/DetectorConstruction.cc.o CMakeFiles/src.dir/src/PhysicsList.cc.o CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.o CMakeFiles/src.dir/src/SphericalParameterisation.cc.o
+/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/ranlib libsrc.a
