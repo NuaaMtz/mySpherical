@@ -4,7 +4,7 @@
 CMakeFiles/src.dir/src/DetectorConstruction.cc.o
  ../include/DetectorConstruction.hh
  ../include/SphericalParameterisation.hh
- /home/mtzmo/Projects/SphericalParameterisation/Example/src/DetectorConstruction.cc
+ /home/mtzmo/Projects/mySpherical/src/DetectorConstruction.cc
  /home/mtzmo/sofeware/geant4/install/include/Geant4/CLHEP/Geometry/BasicVector3D.h
  /home/mtzmo/sofeware/geant4/install/include/Geant4/CLHEP/Geometry/Normal3D.h
  /home/mtzmo/sofeware/geant4/install/include/Geant4/CLHEP/Geometry/Plane3D.h
@@ -127,7 +127,7 @@ CMakeFiles/src.dir/src/DetectorConstruction.cc.o
  /home/mtzmo/sofeware/geant4/install/include/Geant4/tls.hh
 CMakeFiles/src.dir/src/PhysicsList.cc.o
  ../include/PhysicsList.hh
- /home/mtzmo/Projects/SphericalParameterisation/Example/src/PhysicsList.cc
+ /home/mtzmo/Projects/mySpherical/src/PhysicsList.cc
  /home/mtzmo/sofeware/geant4/install/include/Geant4/CLHEP/Units/PhysicalConstants.h
  /home/mtzmo/sofeware/geant4/install/include/Geant4/CLHEP/Units/SystemOfUnits.h
  /home/mtzmo/sofeware/geant4/install/include/Geant4/G4AutoLock.hh
@@ -173,7 +173,7 @@ CMakeFiles/src.dir/src/PhysicsList.cc.o
  /home/mtzmo/sofeware/geant4/install/include/Geant4/tls.hh
 CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.o
  ../include/PrimaryGeneratorAction.hh
- /home/mtzmo/Projects/SphericalParameterisation/Example/src/PrimaryGeneratorAction.cc
+ /home/mtzmo/Projects/mySpherical/src/PrimaryGeneratorAction.cc
  /home/mtzmo/sofeware/geant4/install/include/Geant4/CLHEP/Geometry/BasicVector3D.h
  /home/mtzmo/sofeware/geant4/install/include/Geant4/CLHEP/Geometry/Normal3D.h
  /home/mtzmo/sofeware/geant4/install/include/Geant4/CLHEP/Geometry/Point3D.h
@@ -316,7 +316,7 @@ CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.o
  /home/mtzmo/sofeware/geant4/install/include/Geant4/tls.hh
 CMakeFiles/src.dir/src/SphericalParameterisation.cc.o
  ../include/SphericalParameterisation.hh
- /home/mtzmo/Projects/SphericalParameterisation/Example/src/SphericalParameterisation.cc
+ /home/mtzmo/Projects/mySpherical/src/SphericalParameterisation.cc
  /home/mtzmo/sofeware/geant4/install/include/Geant4/CLHEP/Geometry/BasicVector3D.h
  /home/mtzmo/sofeware/geant4/install/include/Geant4/CLHEP/Geometry/Normal3D.h
  /home/mtzmo/sofeware/geant4/install/include/Geant4/CLHEP/Geometry/Plane3D.h

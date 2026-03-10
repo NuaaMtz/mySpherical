@@ -4,10 +4,10 @@ set(CMAKE_DEPENDS_LANGUAGES
   )
 # The set of files for implicit dependencies of each language:
 set(CMAKE_DEPENDS_CHECK_CXX
-  "/home/mtzmo/Projects/SphericalParameterisation/Example/src/DetectorConstruction.cc" "/home/mtzmo/Projects/SphericalParameterisation/Example/build/CMakeFiles/src.dir/src/DetectorConstruction.cc.o"
-  "/home/mtzmo/Projects/SphericalParameterisation/Example/src/PhysicsList.cc" "/home/mtzmo/Projects/SphericalParameterisation/Example/build/CMakeFiles/src.dir/src/PhysicsList.cc.o"
-  "/home/mtzmo/Projects/SphericalParameterisation/Example/src/PrimaryGeneratorAction.cc" "/home/mtzmo/Projects/SphericalParameterisation/Example/build/CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.o"
-  "/home/mtzmo/Projects/SphericalParameterisation/Example/src/SphericalParameterisation.cc" "/home/mtzmo/Projects/SphericalParameterisation/Example/build/CMakeFiles/src.dir/src/SphericalParameterisation.cc.o"
+  "/home/mtzmo/Projects/mySpherical/src/DetectorConstruction.cc" "/home/mtzmo/Projects/mySpherical/build/CMakeFiles/src.dir/src/DetectorConstruction.cc.o"
+  "/home/mtzmo/Projects/mySpherical/src/PhysicsList.cc" "/home/mtzmo/Projects/mySpherical/build/CMakeFiles/src.dir/src/PhysicsList.cc.o"
+  "/home/mtzmo/Projects/mySpherical/src/PrimaryGeneratorAction.cc" "/home/mtzmo/Projects/mySpherical/build/CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.o"
+  "/home/mtzmo/Projects/mySpherical/src/SphericalParameterisation.cc" "/home/mtzmo/Projects/mySpherical/build/CMakeFiles/src.dir/src/SphericalParameterisation.cc.o"
   )
 set(CMAKE_CXX_COMPILER_ID "GNU")
 

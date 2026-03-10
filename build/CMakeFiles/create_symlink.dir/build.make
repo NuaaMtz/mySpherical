@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/mtzmo/Projects/SphericalParameterisation/Example
+CMAKE_SOURCE_DIR = /home/mtzmo/Projects/mySpherical
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/mtzmo/Projects/SphericalParameterisation/Example/build
+CMAKE_BINARY_DIR = /home/mtzmo/Projects/mySpherical/build
 
 # Utility rule file for create_symlink.
 
@@ -54,8 +54,8 @@ CMAKE_BINARY_DIR = /home/mtzmo/Projects/SphericalParameterisation/Example/build
 include CMakeFiles/create_symlink.dir/progress.make
 
 CMakeFiles/create_symlink:
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/mtzmo/Projects/SphericalParameterisation/Example/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Symlinking compile_commands.json to ../compile_commands.json"
-	/usr/bin/cmake -E create_symlink /home/mtzmo/Projects/SphericalParameterisation/Example/build/compile_commands.json /home/mtzmo/Projects/SphericalParameterisation/Example/compile_commands.json
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/mtzmo/Projects/mySpherical/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Symlinking compile_commands.json to ../compile_commands.json"
+	/usr/bin/cmake -E create_symlink /home/mtzmo/Projects/mySpherical/build/compile_commands.json /home/mtzmo/Projects/mySpherical/compile_commands.json
 
 create_symlink: CMakeFiles/create_symlink
 create_symlink: CMakeFiles/create_symlink.dir/build.make
@@ -72,6 +72,6 @@ CMakeFiles/create_symlink.dir/clean:
 .PHONY : CMakeFiles/create_symlink.dir/clean
 
 CMakeFiles/create_symlink.dir/depend:
-	cd /home/mtzmo/Projects/SphericalParameterisation/Example/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/mtzmo/Projects/SphericalParameterisation/Example /home/mtzmo/Projects/SphericalParameterisation/Example /home/mtzmo/Projects/SphericalParameterisation/Example/build /home/mtzmo/Projects/SphericalParameterisation/Example/build /home/mtzmo/Projects/SphericalParameterisation/Example/build/CMakeFiles/create_symlink.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/mtzmo/Projects/mySpherical/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/mtzmo/Projects/mySpherical /home/mtzmo/Projects/mySpherical /home/mtzmo/Projects/mySpherical/build /home/mtzmo/Projects/mySpherical/build /home/mtzmo/Projects/mySpherical/build/CMakeFiles/create_symlink.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/create_symlink.dir/depend
 

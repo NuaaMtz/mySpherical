@@ -5,7 +5,7 @@ CMakeFiles/SphericalParameterisationExample.dir/main.cc.o
  ../include/DetectorConstruction.hh
  ../include/PhysicsList.hh
  ../include/PrimaryGeneratorAction.hh
- /home/mtzmo/Projects/SphericalParameterisation/Example/main.cc
+ /home/mtzmo/Projects/mySpherical/main.cc
  /home/mtzmo/sofeware/geant4/install/include/Geant4/CLHEP/Geometry/BasicVector3D.h
  /home/mtzmo/sofeware/geant4/install/include/Geant4/CLHEP/Geometry/Normal3D.h
  /home/mtzmo/sofeware/geant4/install/include/Geant4/CLHEP/Geometry/Plane3D.h

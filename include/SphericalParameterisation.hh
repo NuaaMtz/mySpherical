@@ -1,6 +1,7 @@
 #pragma once
 
 //前向声明
+#include <G4Types.hh>
 class G4Sphere;
 class G4Trd;
 class G4Trap;
@@ -48,6 +49,8 @@ class SphericalParameterisation : public G4VPVParameterisation
     G4double GetThetaSafety() const { return _thetaSafety; }
     //todo:： 移除特定copynumber
     const std::vector<int>& GetSkipVoxe() const{return _skipVoxe;}
+    //! 获取总copynumber
+    G4int GetCopyNumber()const{return _nCopies;}
 
 
     //设置安全间距参数
@@ -55,9 +58,7 @@ class SphericalParameterisation : public G4VPVParameterisation
     void SetPhiSafety(G4double newVal) { _phiSafety = newVal; }
     void SetThetaSafety(G4double newVal) { _thetaSafety = newVal; }
     //todo:： 移除特定copynumber
-    void SetSkipVoxe(const std::vector<int>& newVec){
-      _skipVoxe=std::move(newVec);// 转移所有权避免拷贝
-    }
+    void SetSkipVoxe(const std::vector<int>& newVec);
     // 设置体素材料
     void SetVacuumMaterial(G4Material* mat) { _vacuumMaterial = mat; }
       
@@ -86,6 +87,7 @@ class SphericalParameterisation : public G4VPVParameterisation
     static G4Sphere testSphere;
 
     //空实现：隐藏编译器警告，重写所有从基类继承的其他 ComputeDimensions 虚函数
+    // 其他几何体
     void ComputeDimensions (G4Box&, const G4int, const G4VPhysicalVolume*) const override {}
     void ComputeDimensions (G4Trd&, const G4int, const G4VPhysicalVolume*) const override {}
     void ComputeDimensions (G4Tubs&, const G4int, const G4VPhysicalVolume*) const override {}

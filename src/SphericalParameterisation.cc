@@ -44,6 +44,7 @@ SphericalParameterisation::SphericalParameterisation(const G4double innerRadius,
     _radialIncrements = (_outerRadius-_innerRadius)/_radialSegmentThickness;
     _phiIncrements = (_endPhi-_startPhi)/_phiSegmentDegrees;
     _thetaIncrements = (_endTheta-_startTheta)/_thetaSegmentDegrees;
+    //! [0, _nCopies-1]
     _nCopies = _thetaIncrements*_phiIncrements*_radialIncrements;
 
     //设置安全间距的默认值
@@ -205,7 +206,7 @@ G4Material* SphericalParameterisation::ComputeMaterial(const G4int copyNo, G4VPh
     {
         // 设置为红色
         G4VisAttributes* redVis = new G4VisAttributes(G4Colour(1.0, 0.0, 0.0));
-        redVis->SetVisibility(false);
+        redVis->SetVisibility(true);
         redVis->SetForceSolid(true);
         logVol->SetVisAttributes(redVis);
         
@@ -214,14 +215,41 @@ G4Material* SphericalParameterisation::ComputeMaterial(const G4int copyNo, G4VPh
     }
     else
     {
-        // 设置为黄色（正常材料的颜色）
-        G4VisAttributes* normalVis = new G4VisAttributes(G4Colour(1.0, 1.0, 0.3));
-        normalVis->SetVisibility(true);
-        normalVis->SetForceSolid(true);
-        logVol->SetVisAttributes(normalVis);
+        // 设置为天蓝色并且透明
+        G4VisAttributes* skyBlueVis = new G4VisAttributes(G4Colour(0.53, 0.81, 0.98, 0.6)); // 天蓝色，透明度0.3
+        skyBlueVis->SetVisibility(true);
+        skyBlueVis->SetForceSolid(true);
+        logVol->SetVisAttributes(skyBlueVis);
         
         // 返回逻辑体原本的材料
         return logVol->GetMaterial();
     }
 }
 
+void SphericalParameterisation::SetSkipVoxe(const std::vector<int>& newVec)
+{
+    // 验证所有 copyNo 是否在有效范围内
+    for(auto copyNo : newVec)
+    {
+        if(copyNo < 0 || copyNo >= _nCopies)
+        {
+            G4cout << "错误：SetSkipVoxe 中的 copyNo " << copyNo 
+                   << " 超出有效范围 [0, " << _nCopies-1 << "]" << G4endl;
+            abort();
+        }
+    }
+    
+    // 验证通过，设置跳过列表
+   _skipVoxe=std::move(newVec);// 转移所有权避免拷贝
+    
+    // 打印确认信息
+    if(!_skipVoxe.empty())
+    {
+        G4cout << "SphericalParameterisation: 已设置跳过以下体素：";
+        for(auto val : _skipVoxe)
+        {
+            G4cout << val << " ";
+        }
+        G4cout << G4endl;
+    }
+}

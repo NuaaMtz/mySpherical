@@ -20,23 +20,23 @@ G4VModularPhysicsList.hh
 G4VUserPrimaryGeneratorAction.hh
 ../include/G4VUserPrimaryGeneratorAction.hh
 
-/home/mtzmo/Projects/SphericalParameterisation/Example/main.cc
+/home/mtzmo/Projects/mySpherical/main.cc
 G4RunManager.hh
-/home/mtzmo/Projects/SphericalParameterisation/Example/G4RunManager.hh
+/home/mtzmo/Projects/mySpherical/G4RunManager.hh
 G4UImanager.hh
-/home/mtzmo/Projects/SphericalParameterisation/Example/G4UImanager.hh
+/home/mtzmo/Projects/mySpherical/G4UImanager.hh
 G4VisExecutive.hh
-/home/mtzmo/Projects/SphericalParameterisation/Example/G4VisExecutive.hh
+/home/mtzmo/Projects/mySpherical/G4VisExecutive.hh
 G4UIExecutive.hh
-/home/mtzmo/Projects/SphericalParameterisation/Example/G4UIExecutive.hh
+/home/mtzmo/Projects/mySpherical/G4UIExecutive.hh
 iostream
 -
 DetectorConstruction.hh
-/home/mtzmo/Projects/SphericalParameterisation/Example/DetectorConstruction.hh
+/home/mtzmo/Projects/mySpherical/DetectorConstruction.hh
 PhysicsList.hh
-/home/mtzmo/Projects/SphericalParameterisation/Example/PhysicsList.hh
+/home/mtzmo/Projects/mySpherical/PhysicsList.hh
 PrimaryGeneratorAction.hh
-/home/mtzmo/Projects/SphericalParameterisation/Example/PrimaryGeneratorAction.hh
+/home/mtzmo/Projects/mySpherical/PrimaryGeneratorAction.hh
 
 /home/mtzmo/sofeware/geant4/install/include/Geant4/CLHEP/Geometry/BasicVector3D.h
 iosfwd

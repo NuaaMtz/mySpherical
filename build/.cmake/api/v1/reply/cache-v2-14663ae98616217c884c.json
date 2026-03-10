@@ -55,7 +55,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "/home/mtzmo/Projects/SphericalParameterisation/Example/build"
+			"value" : "/home/mtzmo/Projects/mySpherical/build"
 		},
 		{
 			"name" : "CMAKE_CACHE_MAJOR_VERSION",
@@ -643,7 +643,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "/home/mtzmo/Projects/SphericalParameterisation/Example"
+			"value" : "/home/mtzmo/Projects/mySpherical"
 		},
 		{
 			"name" : "CMAKE_INSTALL_PREFIX",
@@ -2487,7 +2487,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "/home/mtzmo/Projects/SphericalParameterisation/Example/build"
+			"value" : "/home/mtzmo/Projects/mySpherical/build"
 		},
 		{
 			"name" : "SphericalParameterisationExample_SOURCE_DIR",
@@ -2499,7 +2499,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "/home/mtzmo/Projects/SphericalParameterisation/Example"
+			"value" : "/home/mtzmo/Projects/mySpherical"
 		},
 		{
 			"name" : "X11_ICE_INCLUDE_PATH",

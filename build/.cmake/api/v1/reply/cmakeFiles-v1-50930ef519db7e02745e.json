@@ -1311,8 +1311,8 @@
 	"kind" : "cmakeFiles",
 	"paths" : 
 	{
-		"build" : "/home/mtzmo/Projects/SphericalParameterisation/Example/build",
-		"source" : "/home/mtzmo/Projects/SphericalParameterisation/Example"
+		"build" : "/home/mtzmo/Projects/mySpherical/build",
+		"source" : "/home/mtzmo/Projects/mySpherical"
 	},
 	"version" : 
 	{

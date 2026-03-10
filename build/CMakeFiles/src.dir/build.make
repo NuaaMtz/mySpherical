@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/mtzmo/Projects/SphericalParameterisation/Example
+CMAKE_SOURCE_DIR = /home/mtzmo/Projects/mySpherical
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/mtzmo/Projects/SphericalParameterisation/Example/build
+CMAKE_BINARY_DIR = /home/mtzmo/Projects/mySpherical/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/src.dir/depend.make
@@ -59,55 +59,55 @@ include CMakeFiles/src.dir/flags.make
 
 CMakeFiles/src.dir/src/DetectorConstruction.cc.o: CMakeFiles/src.dir/flags.make
 CMakeFiles/src.dir/src/DetectorConstruction.cc.o: ../src/DetectorConstruction.cc
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mtzmo/Projects/SphericalParameterisation/Example/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/src.dir/src/DetectorConstruction.cc.o"
-	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/src.dir/src/DetectorConstruction.cc.o -c /home/mtzmo/Projects/SphericalParameterisation/Example/src/DetectorConstruction.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mtzmo/Projects/mySpherical/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/src.dir/src/DetectorConstruction.cc.o"
+	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/src.dir/src/DetectorConstruction.cc.o -c /home/mtzmo/Projects/mySpherical/src/DetectorConstruction.cc
 
 CMakeFiles/src.dir/src/DetectorConstruction.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/src.dir/src/DetectorConstruction.cc.i"
-	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mtzmo/Projects/SphericalParameterisation/Example/src/DetectorConstruction.cc > CMakeFiles/src.dir/src/DetectorConstruction.cc.i
+	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mtzmo/Projects/mySpherical/src/DetectorConstruction.cc > CMakeFiles/src.dir/src/DetectorConstruction.cc.i
 
 CMakeFiles/src.dir/src/DetectorConstruction.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/src.dir/src/DetectorConstruction.cc.s"
-	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mtzmo/Projects/SphericalParameterisation/Example/src/DetectorConstruction.cc -o CMakeFiles/src.dir/src/DetectorConstruction.cc.s
+	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mtzmo/Projects/mySpherical/src/DetectorConstruction.cc -o CMakeFiles/src.dir/src/DetectorConstruction.cc.s
 
 CMakeFiles/src.dir/src/PhysicsList.cc.o: CMakeFiles/src.dir/flags.make
 CMakeFiles/src.dir/src/PhysicsList.cc.o: ../src/PhysicsList.cc
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mtzmo/Projects/SphericalParameterisation/Example/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/src.dir/src/PhysicsList.cc.o"
-	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/src.dir/src/PhysicsList.cc.o -c /home/mtzmo/Projects/SphericalParameterisation/Example/src/PhysicsList.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mtzmo/Projects/mySpherical/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/src.dir/src/PhysicsList.cc.o"
+	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/src.dir/src/PhysicsList.cc.o -c /home/mtzmo/Projects/mySpherical/src/PhysicsList.cc
 
 CMakeFiles/src.dir/src/PhysicsList.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/src.dir/src/PhysicsList.cc.i"
-	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mtzmo/Projects/SphericalParameterisation/Example/src/PhysicsList.cc > CMakeFiles/src.dir/src/PhysicsList.cc.i
+	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mtzmo/Projects/mySpherical/src/PhysicsList.cc > CMakeFiles/src.dir/src/PhysicsList.cc.i
 
 CMakeFiles/src.dir/src/PhysicsList.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/src.dir/src/PhysicsList.cc.s"
-	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mtzmo/Projects/SphericalParameterisation/Example/src/PhysicsList.cc -o CMakeFiles/src.dir/src/PhysicsList.cc.s
+	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mtzmo/Projects/mySpherical/src/PhysicsList.cc -o CMakeFiles/src.dir/src/PhysicsList.cc.s
 
 CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.o: CMakeFiles/src.dir/flags.make
 CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.o: ../src/PrimaryGeneratorAction.cc
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mtzmo/Projects/SphericalParameterisation/Example/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.o"
-	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.o -c /home/mtzmo/Projects/SphericalParameterisation/Example/src/PrimaryGeneratorAction.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mtzmo/Projects/mySpherical/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.o"
+	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.o -c /home/mtzmo/Projects/mySpherical/src/PrimaryGeneratorAction.cc
 
 CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.i"
-	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mtzmo/Projects/SphericalParameterisation/Example/src/PrimaryGeneratorAction.cc > CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.i
+	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mtzmo/Projects/mySpherical/src/PrimaryGeneratorAction.cc > CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.i
 
 CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.s"
-	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mtzmo/Projects/SphericalParameterisation/Example/src/PrimaryGeneratorAction.cc -o CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.s
+	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mtzmo/Projects/mySpherical/src/PrimaryGeneratorAction.cc -o CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.s
 
 CMakeFiles/src.dir/src/SphericalParameterisation.cc.o: CMakeFiles/src.dir/flags.make
 CMakeFiles/src.dir/src/SphericalParameterisation.cc.o: ../src/SphericalParameterisation.cc
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mtzmo/Projects/SphericalParameterisation/Example/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/src.dir/src/SphericalParameterisation.cc.o"
-	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/src.dir/src/SphericalParameterisation.cc.o -c /home/mtzmo/Projects/SphericalParameterisation/Example/src/SphericalParameterisation.cc
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/mtzmo/Projects/mySpherical/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/src.dir/src/SphericalParameterisation.cc.o"
+	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/src.dir/src/SphericalParameterisation.cc.o -c /home/mtzmo/Projects/mySpherical/src/SphericalParameterisation.cc
 
 CMakeFiles/src.dir/src/SphericalParameterisation.cc.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/src.dir/src/SphericalParameterisation.cc.i"
-	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mtzmo/Projects/SphericalParameterisation/Example/src/SphericalParameterisation.cc > CMakeFiles/src.dir/src/SphericalParameterisation.cc.i
+	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/mtzmo/Projects/mySpherical/src/SphericalParameterisation.cc > CMakeFiles/src.dir/src/SphericalParameterisation.cc.i
 
 CMakeFiles/src.dir/src/SphericalParameterisation.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/src.dir/src/SphericalParameterisation.cc.s"
-	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mtzmo/Projects/SphericalParameterisation/Example/src/SphericalParameterisation.cc -o CMakeFiles/src.dir/src/SphericalParameterisation.cc.s
+	/home/mtzmo/sofeware/miniconda3/envs/mygeant4/bin/x86_64-conda-linux-gnu-c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/mtzmo/Projects/mySpherical/src/SphericalParameterisation.cc -o CMakeFiles/src.dir/src/SphericalParameterisation.cc.s
 
 # Object files for target src
 src_OBJECTS = \
@@ -125,7 +125,7 @@ libsrc.a: CMakeFiles/src.dir/src/PrimaryGeneratorAction.cc.o
 libsrc.a: CMakeFiles/src.dir/src/SphericalParameterisation.cc.o
 libsrc.a: CMakeFiles/src.dir/build.make
 libsrc.a: CMakeFiles/src.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/mtzmo/Projects/SphericalParameterisation/Example/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX static library libsrc.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/mtzmo/Projects/mySpherical/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX static library libsrc.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/src.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/src.dir/link.txt --verbose=$(VERBOSE)
 
@@ -139,6 +139,6 @@ CMakeFiles/src.dir/clean:
 .PHONY : CMakeFiles/src.dir/clean
 
 CMakeFiles/src.dir/depend:
-	cd /home/mtzmo/Projects/SphericalParameterisation/Example/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/mtzmo/Projects/SphericalParameterisation/Example /home/mtzmo/Projects/SphericalParameterisation/Example /home/mtzmo/Projects/SphericalParameterisation/Example/build /home/mtzmo/Projects/SphericalParameterisation/Example/build /home/mtzmo/Projects/SphericalParameterisation/Example/build/CMakeFiles/src.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/mtzmo/Projects/mySpherical/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/mtzmo/Projects/mySpherical /home/mtzmo/Projects/mySpherical /home/mtzmo/Projects/mySpherical/build /home/mtzmo/Projects/mySpherical/build /home/mtzmo/Projects/mySpherical/build/CMakeFiles/src.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/src.dir/depend
 
